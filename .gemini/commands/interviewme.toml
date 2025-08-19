@@ -1,0 +1,8 @@
+name = "interviewme"
+description = "Generates interview questions based on a job description."
+usage = "/interviewme"
+parameters = []
+
+[script]
+path = "interview_question_generator.py"
+working_directory = "/home/matt/PycharmProjects/Gemini_cli_job_interviewer"
